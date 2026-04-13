@@ -1,0 +1,5 @@
+# 1. A pasta de compilação (Gigante e dependente da sua máquina)
+/target/
+
+# 2. Arquivos de log de teste (Evita vazar dados ou estourar o limite do GitHub)
+*.log
